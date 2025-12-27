@@ -1,0 +1,35 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "noti01 (Chrome)",
+            "request": "launch",
+            "type": "dart",
+            "deviceId": "chrome"
+        },
+        {
+            "name": "noti01",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "noti01 (profile mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "noti01 (release mode)",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "noti01 (Flutter SM M366K)",
+            "program": "lib/main.dart",
+            "deviceId": "R5CY63QD73R",
+            "request": "launch",
+            "type": "dart"
+        }
+    ]
+}
